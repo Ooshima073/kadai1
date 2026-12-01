@@ -15,3 +15,14 @@ header {
 h2 {
   color: #2e7d6b;
 }
+
+ul {
+  background-color: #ffffff;
+  padding: 16px 32px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+li {
+  margin-bottom: 8px;
+}
