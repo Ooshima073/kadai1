@@ -26,3 +26,13 @@ ul {
 li {
   margin-bottom: 8px;
 }
+
+@media (max-width: 600px) {
+  body {
+    padding: 16px;
+  }
+
+  ul {
+    padding: 12px 24px;
+  }
+}
